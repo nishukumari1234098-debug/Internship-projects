@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-div">
+        <div class="container">
+            <h1>🌡️ Temp Converter</h1>
+            <p class="subtitle">Convert temperature easily!</p>
+            
+            <div class="input-box">
+                <label for="tempInput">Enter Temperature:</label>
+                <input type="number" id="tempInput" placeholder="Enter the temperature" required>
+            </div>
+
+            <div class="input-box">
+                <label for="fromUnit">From:</label>
+                <select id="fromUnit">
+                    <option value="celsius">Celsius (°C)</option>
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="kelvin">Kelvin (K)</option>
+                </select>
+            </div>
+                
+            <div class="input-box">
+                <label for="toUnit">To:</label>
+                <select id="toUnit">
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="celsius">Celsius (°C)</option>
+                    <option value="kelvin">Kelvin (K)</option>
+                </select>
+            </div>
+
+            <button class="convert-btn" onclick="convert()">Convert</button>
+
+            <div class="result-box">
+                <p class="result-text">Result will appear here</p>
+                <div class="result-value" id="result">---</div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
